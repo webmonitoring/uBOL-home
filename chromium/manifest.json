@@ -65,11 +65,6 @@
         "path": "/rulesets/main/block-lan.json"
       },
       {
-        "id": "dpollock-0",
-        "enabled": true,
-        "path": "/rulesets/main/dpollock-0.json"
-      },
-      {
         "id": "adguard-spyware-url",
         "enabled": true,
         "path": "/rulesets/main/adguard-spyware-url.json"
@@ -341,7 +336,7 @@
   "storage": {
     "managed_schema": "managed_storage.json"
   },
-  "version": "2026.628.2035",
+  "version": "2026.1127.1828",
   "web_accessible_resources": [
     {
       "resources": [
@@ -393,6 +388,7 @@
         "web_accessible_resources/noop.css",
         "web_accessible_resources/32x32.png",
         "web_accessible_resources/2x2.png",
+        "web_accessible_resources/3x2.png",
         "web_accessible_resources/noop.html",
         "web_accessible_resources/amazon_ads.js",
         "web_accessible_resources/googletagservices_gpt.js",
@@ -417,6 +413,7 @@
         "web_accessible_resources/nitropay_ads.js",
         "web_accessible_resources/chartbeat.js",
         "web_accessible_resources/noop.json",
+        "web_accessible_resources/freestar_pubfig.js",
         "web_accessible_resources/noeval-silent.js"
       ],
       "matches": [

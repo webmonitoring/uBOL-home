@@ -1,5 +1,209 @@
-- [Excluded resource types must exclude `main_frame`
-](https://github.com/gorhill/uBlock/commit/a2ed727d21)
+- Updated filter lists
+
+----------
+
+### 2026.1122.1948
+
+- [[scriptlets] Add support for path-based targets](https://github.com/gorhill/uBlock/commit/a23b117141)
+- [Improve launch reliability of overlay-based tools](https://github.com/gorhill/uBlock/commit/686d00432e)
+- [[security] Conceal DOM of overlay-based tools inside a shadow DOM](https://github.com/gorhill/uBlock/commit/1765528bec)
+- Updated filter lists
+
+----------
+
+### 2026.1116.1650
+
+- [Report html/body elements in element picker](https://github.com/gorhill/uBlock/commit/9510a0b38c)
+- Updated filter lists
+
+----------
+
+### 2026.1110.1816
+
+- [Do not report user styles injection failure as error](https://github.com/gorhill/uBlock/commit/b4979e4b6b)
+- [Valid secret required to launch interactive tool overlays](https://github.com/gorhill/uBlock/commit/ead588aa5c)
+- Updated filter lists
+
+----------
+
+### 2026.1103.1743
+
+- Updated filter lists
+
+----------
+
+### 2026.1026.1812
+
+- [Fix permission grant routing](https://github.com/uBlockOrigin/uBOL-home/pull/773) by @gitbyapp
+- [Fix permission change serialization and userScripts state caching](https://github.com/uBlockOrigin/uBOL-home/pull/772) by @gitbyapp
+- Updated filter lists
+
+----------
+
+### 2026.1021.1354
+
+- Updated filter lists
+
+----------
+
+### 2026.1018.2229
+
+- [Remove no longer needed Safari workaround in overlay tools](https://github.com/gorhill/uBlock/commit/dfca51bea2)
+- [Fix unstyled frame quirk when launching overlay tools](https://github.com/gorhill/uBlock/commit/91ac031726)
+- Updated filter lists
+
+----------
+
+### 2026.1012.1545
+
+- [Remove access to filter creation in popup when "no filtering"](https://github.com/gorhill/uBlock/commit/610c2431dc)
+- [De-duplicate scriptlet functions across rulesets](https://github.com/gorhill/uBlock/commit/b711687470)
+- Updated filter lists
+
+----------
+
+### 2026.1006.1931
+
+- Updated filter lists
+
+----------
+
+### 2026.930.1227
+
+- Updated filter lists
+
+----------
+
+### 2026.926.2202
+
+- [Add support for editor commands as buttons](https://github.com/gorhill/uBlock/commit/a3185dc14a)
+- [Improve detection of non-website pages](https://github.com/gorhill/uBlock/commit/815627024c)
+- [Add support for web_accessible_resources-based scriptlet filters](https://github.com/gorhill/uBlock/commit/bf7c4764fc)
+- Updated filter lists
+
+----------
+
+### 2026.920.1710
+
+- [Preemptively inject user styles locally](https://github.com/gorhill/uBlock/commit/272007789b)
+- [Move managed custom scriptlet filters to sandbox](https://github.com/gorhill/uBlock/commit/cd8b675634)
+- [Make popup panel ready to deal with non-website web pages](https://github.com/gorhill/uBlock/commit/dd5c1bae63)
+- Updated filter lists
+
+----------
+
+### 2026.914.1325
+
+- Updated filter lists
+
+----------
+
+### 2026.907.2003
+
+- [Fix admin `noFiltering` not taking precedence over user changes](https://github.com/gorhill/uBlock/commit/6edba1597f)
+- Updated filter lists
+
+----------
+
+### 2026.901.1442
+
+- Updated filter lists
+
+----------
+
+### 2026.825.1619
+
+- [Replace List-KR with filterslists-KO](https://github.com/gorhill/uBlock/commit/20d3c5b9d0)
+- [Add missing configuration items from backup/restore](https://github.com/gorhill/uBlock/commit/39a0106ffc)
+- [Fix "Filter lists" rendering on reset/restore](https://github.com/gorhill/uBlock/commit/f94bf63c91)
+- Updated filter lists
+
+----------
+
+### 2026.819.1210
+
+- [Fix performance issue when importing large lists](https://github.com/gorhill/uBlock/commit/10ae629288)
+- Updated filter lists
+
+----------
+
+### 2026.818.1458 
+
+- [Reject `popup` filters with excluded origins](https://github.com/gorhill/uBlock/commit/37a2ce19d3)
+- [Mind `to=` option when converting `popup` filters](https://github.com/gorhill/uBlock/commit/c68df492fd)
+- Updated filter lists
+
+----------
+
+### 2026.812.1211
+
+- Updated filter lists
+
+----------
+
+### 2026.811.1529
+
+- [Add support for broad scriptlet exception (`#@#js()`)](https://github.com/gorhill/uBlock/commit/fd67cde545)
+- [Fix "Imported lists" section not updating properly](https://github.com/gorhill/uBlock/commit/2e13a766c5)
+- [Patch `removeParams` rules with `main_frame` & `initiatorDomains` properties](https://github.com/gorhill/uBlock/commit/a873fd2b29)
+- [Add "user scripts" permission warning for sandbox filters](https://github.com/gorhill/uBlock/commit/5c34167eb4)
+- Updated filter lists
+
+----------
+
+### 2026.804.1652
+
+- Updated filter lists
+
+----------
+
+### 2026.729.1529
+
+- [Fix unintended skipping of applying enabled rulesets](https://github.com/gorhill/uBlock/commit/1b782e417e)
+- [Add link to documentation](https://github.com/gorhill/uBlock/commit/7a614ccf5d)
+- Updated filter lists
+
+----------
+
+### 2026.723.1724
+
+- [Add support to move stock lists to imported lists](https://github.com/gorhill/uBlock/commit/64deacc98c)
+- [Hide list group which have no list](https://github.com/gorhill/uBlock/commit/52e66ff81a)
+- Updated filter lists
+
+----------
+
+### 2026.714.1952
+
+- Updated filter lists
+
+----------
+
+### 2026.713.1408
+
+- [Cache fetched lists on a per platform basis](https://github.com/gorhill/uBlock/commit/031b52ba4d)
+- Updated filter lists
+
+----------
+
+### 2026.711.25
+
+- [Add support for excluded hostnames in `popup` filters](https://github.com/gorhill/uBlock/commit/0d0f4d6406)
+- [Fix processing of preparse directives in imported lists](https://github.com/gorhill/uBlock/commit/4dae710c34)
+- Updated filter lists
+
+----------
+
+### 2026.705.2152
+
+- [Discard rules with `topDomains` condition when not supported](https://github.com/gorhill/uBlock/commit/993d42c374)
+- Updated filter lists
+
+----------
+
+### 2026.628.2035
+
+- [Excluded resource types must exclude `main_frame`](https://github.com/gorhill/uBlock/commit/a2ed727d21)
 - Updated filter lists
 
 ----------
